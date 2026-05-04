@@ -1,6 +1,8 @@
 # semsfa
 Semiparametric Estimation of Stochastic Frontier Models Use semsfa With (In) R Software
 
+https://www.youtube.com/watch?v=D_IlQpHWK-g
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
